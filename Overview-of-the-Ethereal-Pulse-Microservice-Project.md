@@ -1,11 +1,9 @@
----
-
 **Cloud-native Node.js microservice,** designed for effortless email delivery through **Azure Communication Services (ACS)** and **AWS Simple Email Service (SES)**.  This integration bypasses direct interaction with our core APIs, traditionally used by microservices. Instead, it offers a **flexible SDK** for streamlined email sending functionality accessible from various applications. The system incorporates a queue mechanism to efficiently manage high-volume email traffic and leverages **strong APIs** with **secure JWT-based authorization**.
 
 ## **Project Goals**
 
 - Deliver a reliable and scalable microservice for email delivery, independent of direct API access.
-- Integrate with a queue system for guaranteed and systematic email request processing.
+- Integrate with a queue mechanism for guaranteed and systematic email request processing.
 - Ensure secure API interactions through JWT-based authorization.
 - Enable multi-cloud email delivery via ACS and SES, without requiring direct microservice API calls.
 - Provide an SDK that simplifies email integration for developers, offering an alternative to complex REST API interactions.
@@ -25,7 +23,7 @@
     - Enables interaction with the microservice through an intuitive interface, bypassing direct API calls.
 4. **Data Management:**
     - Preference for Azure Cosmos DB, adaptable to other databases like PostgreSQL via custom connectors.
-5. **Queue System:**
+5. **Queue mechanism:**
     - Implementation of a message queuing protocol to manage email traffic.
     - Ensures efficient and fail-safe email processing, independent of the chosen SDK.
     - Provides scalability to accommodate fluctuating email volumes.
@@ -49,18 +47,18 @@
     - Develop a native programming language SDK in Typescript, Java, and Kotlin to encapsulate microservice API communication (or completely bypass them if not required).
     - Provide functions for sending emails with parameters for recipients, subjects, and bodies, all handled through the SDK.
     - Include features for file attachments and additional email headers.
-4. **Queue System Integration:**
+4. **Queue mechanism Integration:**
     - Incorporation of a message queue to regulate email request processing, facilitated by the SDK.
     - Configuration for high availability and redundancy.
 5. **Quality Assurance:**
     - Execution of extensive unit and integration tests for all components.
 6. **Deployment:**
-    - Containerization with Docker for consistent deployment across cloud environments.
+    - Containerisation with Docker for consistent deployment across cloud environments.
 7. **Monitoring:**
     - Adoption of cloud-based monitoring and logging for comprehensive observability.
 
 ## **Anticipated Benefits**
 
 - A robust, scalable cloud-native architecture capable of handling high email volumes, regardless of the chosen integration method (SDK or optional direct API).
-- Consistent email delivery performance through a reliable queue system.
+- Consistent email delivery performance through a reliable queue mechanism.
 - Secure and simplified email operations through a user-friendly SDK, offering an alternative to complex REST API interactions.
