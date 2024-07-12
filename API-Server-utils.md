@@ -3,7 +3,7 @@ Postman Collection:
 
 MongoDB Collections:
 - [mydatabase.templates.json](https://github.com/user-attachments/files/16108840/mydatabase.templates.json)
-- [mydatabase.users.json](https://github.com/user-attachments/files/16108842/mydatabase.users.json)
+- [users.json](https://github.com/user-attachments/files/16191559/users.json)
 - [mydatabase.apikeys.json](https://github.com/user-attachments/files/16109126/mydatabase.apikeys.json)
 
 To be able to call API import all collections.
