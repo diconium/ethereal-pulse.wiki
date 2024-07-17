@@ -1,5 +1,7 @@
 Postman Collection: 
 - [Ethereal Pulse.postman_collection.json](https://github.com/user-attachments/files/16109283/Ethereal.Pulse.postman_collection.json)
+- [Domains.postman_collection.json](https://github.com/user-attachments/files/16266382/Domains.postman_collection.json) + added domains folder
+
 
 MongoDB Collections:
 - [mydatabase.templates.json](https://github.com/user-attachments/files/16108840/mydatabase.templates.json)
