@@ -22,3 +22,16 @@ Both the WebApp and the server follow a unified deployment strategy:
 #### Secrets Management
 - **WebApp**: No secrets are required.
 - **Server**: Several secrets are required, including `PORT`, `DATABASE_URI`, `CLOUD_PROVIDER_NAME`, and `AZURE_CONNECTION_STRING`. These secrets should be registered in the Azure Container Apps secrets tab and referenced in the server GitHub Action, example: `DATABASE_URI=secretref:database-uri`.
+
+
+
+
+#### WebApp - Auth, POST and GET operation architecture flow
+
+The following image ([WebappSignupLoginCreateGet.pdf](https://github.com/user-attachments/files/17029767/WebappSignupLoginCreateGet.pdf)) displays the Ethereal architecture for the operations (Within the WebApp context):
+* Sign in
+* Sign up
+* Create Template
+* Get all templates
+
+![image](https://github.com/user-attachments/assets/df6ca9a1-3c04-40b9-becf-d307664af9b7)
