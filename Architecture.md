@@ -9,12 +9,6 @@
 - **Framework**: Nest.js
 - **Hosting**: Deployed on Azure Container Apps
 
-### Entity–relationship model
-
-![image](https://github.com/user-attachments/assets/8afcbb4a-690b-4976-8f54-8ae9afc4b094)
-
-
-
 ### Deployment Strategy
 
 Both the WebApp and the server follow a unified deployment strategy:
