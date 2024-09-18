@@ -5,7 +5,7 @@
 This document provides an overview of the Entity-Relationship (ER) model for our database. The ER model illustrates the key entities, relationships, and attributes that form the structure of our database.
 
 ## ER Diagram
-![Entity-Relationship Diagram](https://github.com/diconium/ethereal-pulse/assets/118355470/a2da348f-5cd4-4726-8c77-5e38274361c7)
+![image](https://github.com/user-attachments/assets/8afcbb4a-690b-4976-8f54-8ae9afc4b094)
 
 *Figure 1: Entity-Relationship Diagram*
 
