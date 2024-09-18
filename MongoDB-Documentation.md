@@ -17,55 +17,81 @@ For a detailed, machine-readable representation of the ER model:
 
 ```json
 {
-  "users": {
-    "user_id": "ObjectId",
+  "User": {
+    "lastName": "string",
+    "firstName": "string",
+    "password_hash": "string",
+    "relationships": {
+      "ApiKey": {
+        "type": "1:N",
+        "ref": "ApiKey"
+      },
+      "RecipientsGroup": {
+        "type": "1:N",
+        "ref": "RecipientsGroup"
+      },
+      "Template": {
+        "type": "1:N",
+        "ref": "Template"
+      },
+      "Email": {
+        "type": "1:N",
+        "ref": "Email"
+      }
+    }
+  },
+  "ApiKey": {
+    "name": "string",
+    "token": "string",
+    "userId": {
+      "ref": "User"
+    },
+    "domainId": {
+      "ref": "Domain"
+    },
+    "createdAt": "datetime",
+    "permission": "string"
+  },
+  "RecipientsGroup": {
+    "name": "string",
+    "userId": {
+      "ref": "User"
+    },
+    "recipients": {
+      "ref": "Recipient"
+    }
+  },
+  "Recipient": {
     "email": "string",
-    "password": "string",
-    "emails": "Email[]",
-    "groups": "Group[]",
-    "templates": "Template[]",
-    "api_keys": "ApiKey[]"
+    "firstName": "string",
+    "lastName": "string",
+    "createdAt": "datetime",
+    "unsubscribed": "boolean"
   },
-  "groups": {
-    "group_id": "ObjectId",
+  "Template": {
     "name": "string",
-    "recipients": "Recipient[]"
+    "html": "string",
+    "userId": {
+      "ref": "User"
+    },
+    "subject": "string"
   },
-  "api_keys": {
-    "api_key_id": "ObjectId",
-    "permission": "string",
-    "name": "string",
-    "created_at": "Date",
-    "domain_id": "string",
-    "token": "string"
-  },
-  "templates": {
-    "template_id": "ObjectId",
-    "name": "string",
+  "Email": {
+    "cc": "string",
+    "bcc": "string",
+    "from": "string",
+    "html": "string",
+    "status": "string",
+    "userId": {
+      "ref": "User"
+    },
     "subject": "string",
-    "html": "string"
-  },
-  "integrations": {
-    "integration_id": "ObjectId",
-    "smtp_port": "string",
-    "host": "string",
-    "config_key": "string"
-  },
-  "emails": {
-    "email_id": "ObjectId",
-    "subject": "string",
-    "content": "string",
-    "recipients": "string[]",
-    "cc": "string[]",
-    "bcc": "string[]"
-  },
-  "recipients": {
-    "recipient_id": "ObjectId",
-    "email": "string",
-    "first_name": "string",
-    "last_name": "string",
-    "created_at":"Date",
-    "unsubscribed": "bool"
+    "headers": "object",
+    "recipients": {
+      "ref": "Recipient"
+    },
+    "deliveryID": "string",
+    "attachments": "array"
   }
 }
 ```
